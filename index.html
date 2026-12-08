@@ -15,6 +15,7 @@
   <header>
     <nav>
       <a href="#home" class="logo">Afrida M. Samanta</a>
+      <button class="menu-toggle" aria-label="Open menu">☰</button>
       <ul class="menu">
         <li><a href="#about">About</a></li>
         <li><a href="#research">Research</a></li>
@@ -28,9 +29,11 @@
   </header>
 
   <!-- ===== HOME / HERO ===== -->
-  <section id="home">    <img src="photo.jpeg" alt="Photo of Afrida Mahmud Samanta" class="profile-photo">
+  <section id="home">
+    <img src="photo.jpeg" alt="Photo of Afrida Mahmud Samanta" class="profile-photo">
     <h1>Afrida Mahmud Samanta</h1>
-    <p class="tagline">Mechanical Engineering Student · Renewable Energy &amp; Sustainable Materials</p>
+    <p class="tagline">I'm a <span id="typed">Mechanical Engineering Student</span><span class="cursor">|</span></p>
+    <p class="interests">Renewable Energy · Energy Recovery · Sustainable Materials</p>
     <p>Ahsanullah University of Science and Technology (AUST), Dhaka, Bangladesh</p>
     <div class="buttons">
       <a href="cv.pdf" class="btn" target="_blank">Download CV</a>
@@ -70,38 +73,46 @@
   <section id="projects">
     <h2>Projects</h2>
 
-    <div class="card">
-      <h3>Design of a 10-kW Grid-Connected Rooftop PV Power Plant</h3>
-      <p class="meta">ME 4201 Power Plant Engineering · Team Project · 2026</p>
-      <p>Designed a rooftop solar plant for a residential apartment building in Dhaka, covering system sizing, energy yield, social and environmental impact assessment, and economic analysis.</p>
-      <p class="tools">Tools: RETScreen Expert, MS Excel</p>
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="energy">Energy Systems</button>
+      <button class="filter-btn" data-filter="design">Design &amp; Control</button>
     </div>
 
-    <div class="card">
-      <h3>Design of a 120 MW Wind Power Plant (Albany, Texas)</h3>
-      <p class="meta">ME 4011 Renewable Energy · Team Project · 2026</p>
-      <p>Site assessment, turbine selection, farm layout and performance simulation of a 60-turbine wind farm, with levelized cost of electricity and sustainability analysis.</p>
-      <p class="tools">Tools: NREL System Advisor Model (SAM)</p>
-    </div>
+    <div class="project-grid">
+      <div class="card" data-category="energy">
+        <h3>Design of a 10-kW Grid-Connected Rooftop PV Power Plant</h3>
+        <p class="meta">ME 4201 Power Plant Engineering · Team Project · 2026</p>
+        <p>Designed a rooftop solar plant for a residential apartment building in Dhaka, covering system sizing, energy yield, social and environmental impact assessment, and economic analysis.</p>
+        <p class="tools">Tools: RETScreen Expert, MS Excel</p>
+      </div>
 
-    <div class="card">
-      <h3>Design of a Concentrated Solar Power (CSP) Plant (El Kharga, Egypt)</h3>
-      <p class="meta">ME 4011 Renewable Energy · Team Project · 2026</p>
-      <p>Conceptual design of a solar tower plant with molten-salt thermal energy storage, including resource assessment, heliostat field losses, dispatch strategy and SDG alignment.</p>
-      <p class="tools">Tools: NREL System Advisor Model (SAM)</p>
-    </div>
+      <div class="card" data-category="energy">
+        <h3>Design of a 120 MW Wind Power Plant (Albany, Texas)</h3>
+        <p class="meta">ME 4011 Renewable Energy · Team Project · 2026</p>
+        <p>Site assessment, turbine selection, farm layout and performance simulation of a 60-turbine wind farm, with levelized cost of electricity and sustainability analysis.</p>
+        <p class="tools">Tools: NREL System Advisor Model (SAM)</p>
+      </div>
 
-    <div class="card">
-      <h3>Design of a Belt Pulley System for a Manual Drill Press</h3>
-      <p class="meta">ME 3202 Mechanical Engineering Design · Team Project · 2025</p>
-      <p>Compared design alternatives, selected belt and pulley materials, and verified the design using stress, safety-factor and fatigue analysis.</p>
-      <p class="tools">Methods: Machine design, material selection, FEA</p>
-    </div>
+      <div class="card" data-category="energy">
+        <h3>Design of a Concentrated Solar Power (CSP) Plant (El Kharga, Egypt)</h3>
+        <p class="meta">ME 4011 Renewable Energy · Team Project · 2026</p>
+        <p>Conceptual design of a solar tower plant with molten-salt thermal energy storage, including resource assessment, heliostat field losses, dispatch strategy and SDG alignment.</p>
+        <p class="tools">Tools: NREL System Advisor Model (SAM)</p>
+      </div>
 
-    <div class="card">
-      <h3>Smart Water-Level Sensing and Control Sluice Gate</h3>
-      <p class="meta">Course Project</p>
-      <p>An academic project focused on water-level sensing and sluice-gate control.</p>
+      <div class="card" data-category="design">
+        <h3>Design of a Belt Pulley System for a Manual Drill Press</h3>
+        <p class="meta">ME 3202 Mechanical Engineering Design · Team Project · 2025</p>
+        <p>Compared design alternatives, selected belt and pulley materials, and verified the design using stress, safety-factor and fatigue analysis.</p>
+        <p class="tools">Methods: Machine design, material selection, FEA</p>
+      </div>
+
+      <div class="card" data-category="design">
+        <h3>Smart Water-Level Sensing and Control Sluice Gate</h3>
+        <p class="meta">Course Project</p>
+        <p>An academic project focused on water-level sensing and sluice-gate control.</p>
+      </div>
     </div>
   </section>
 
@@ -111,7 +122,8 @@
     <h3>Simulation &amp; Energy Tools</h3>
     <ul>
       <li>RETScreen Expert</li>
-      <li>NREL System Advisor Model (SAM)</li>      <li>MATLAB (basic)</li>
+      <li>NREL System Advisor Model (SAM)</li>
+      <li>MATLAB (basic)</li>
     </ul>
     <h3>Engineering</h3>
     <ul>
@@ -154,7 +166,8 @@
     <h3>Certifications</h3>
     <ul>
       <li>Programming in C · 10 Minute School · June 2026</li>
-      <li>Project Based Excel · Grameenphone Ltd. · June 2026</li>      <li>The Digital World of Fashion (20 hours) · AUST &amp; GIZ, Digital Skills to Succeed in Asia · March 2026</li>
+      <li>Project Based Excel · Grameenphone Ltd. · June 2026</li>
+      <li>The Digital World of Fashion (20 hours) · AUST &amp; GIZ, Digital Skills to Succeed in Asia · March 2026</li>
       <li>MATLAB Onramp · MathWorks · March 2025 · <a href="https://matlabacademy.mathworks.com/progress/share/certificate.html?id=48fd5028-eb94-40bb-8fe6-77c8b084d365" target="_blank">View certificate</a></li>
     </ul>
   </section>
@@ -183,5 +196,6 @@
     <p>© 2026 Afrida Mahmud Samanta</p>
   </footer>
 
+  <script src="script.js"></script>
 </body>
 </html>
